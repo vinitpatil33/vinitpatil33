@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vinit-patil-61a5492a8/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://vinitpatil33.github.io/vinitpatil.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-166C59?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
+  <a href="https://vinitpatil33.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-166C59?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
   <a href="https://github.com/vinitpatil33?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
