@@ -28,6 +28,7 @@
 
 | Project | What it does | Technical focus |
 | :--- | :--- | :--- |
+| [**NexusAI**](https://github.com/vinitpatil33/NexusAI) · [81-second demo](https://github.com/vinitpatil33/NexusAI/blob/main/docs/demo/NexusAI_V4_Demo.mp4) | Answers questions with citations from local documents, runs read-only SQL queries and evaluates ML models on held-out data. | Python, FastAPI, LangGraph, Qdrant, React |
 | **Semantic Gap Analyzer** | Compares company and client documentation to surface missing, partially covered, and conflicting requirements, with supporting evidence. | Local LLMs, semantic embeddings, FAISS, Ollama, Streamlit |
 | [**VisionFit-AI**](https://github.com/udayzaware27/VisionFit-AI) | Team project for an AI fitness trainer that uses pose estimation for exercise recognition, repetition counting, and form assessment. My focus is ML and exercise recognition. | Python, YOLO-Pose, computer vision |
 | [**Medical Insurance Cost Prediction**](https://github.com/vinitpatil33/medical-insurance-detector) | Predicts insurance charges from structured data using supervised regression. | Scikit-learn, feature engineering, MAE, RMSE |
